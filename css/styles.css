@@ -1962,3 +1962,6 @@ body { background: var(--bg); color: var(--text); }
 .final__points li::before, .model li::before { color: #15803d; }
 .footer { background: var(--bg-2); }
 .globe::before { background: radial-gradient(circle, rgba(62,136,255,.18), transparent 65%); }
+
+/* lead magnet card rendered as a link */
+a.tool{text-decoration:none;color:inherit}
