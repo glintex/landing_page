@@ -8,8 +8,8 @@ Book a call: https://calendly.com/saudagarsaim/30min
 
 ## Offer and pricing
 
-- **2-week Technical Takeover** ($1,500, credited to month 1): audit the product, fix the top 3 fires, agree a written 90-day plan.
-- **90-Day Technical Co-Founder** ($4,900/month, about 20 hours a week, 3-month minimum): weekly shipping against the plan, a Friday update, architecture and security owned end to end, tech lead on investor and customer calls, hire-your-first-engineer kit, technical due-diligence pack. Founding price for the next 2 founders: $3,900/month in exchange for a case study.
+- **1-week Production and Series A Readiness Check** ($1,500, credited to month 1 within 14 days): security, logins, payments, speed, code ownership and investor readiness. Written report and 90-day plan. If it finds fewer than 3 issues worth fixing, it is free.
+- **90-Day Technical Co-Founder** ($4,900/month, about 20 hours a week, month to month): weekly shipping against the plan, a Friday update, architecture and security owned end to end, tech lead on investor and customer calls, hire-your-first-engineer kit, technical due-diligence pack. Founding price for the next 2 founders: $3,900/month in exchange for a case study.
 - **Guarantee**: if the milestone agreed for week 4 isn't shipped, the next month is free.
 - **After 90 days**: stay month to month, or hand over to the first engineer with docs and a runbook.
 

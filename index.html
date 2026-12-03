@@ -69,8 +69,8 @@
           "@type": "OfferCatalog",
           "name": "Technical co-founder services",
           "itemListElement": [
-            { "@type": "Offer", "price": "1500", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "2-week Technical Takeover", "description": "Audit the product, fix the top 3 fires and agree a 90-day plan. Fully credited to month 1." } },
-            { "@type": "Offer", "price": "4900", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "90-Day Technical Co-Founder", "description": "About 20 hours a week, 3-month minimum: weekly shipping against an agreed plan, architecture and security owned end to end, tech lead on investor and customer calls, help hiring the first engineer. Week-4 milestone not shipped means the next month is free." } }
+            { "@type": "Offer", "price": "1500", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "1-week Production and Series A Readiness Check", "description": "Security, logins, payments, speed, code ownership and investor readiness. A written report ranked by business impact and a 90-day plan. If it does not find at least 3 issues worth fixing, it is free. Credited to month 1 if the retainer starts within 14 days." } },
+            { "@type": "Offer", "price": "4900", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "90-Day Technical Co-Founder", "description": "About 20 hours a week, month to month: weekly shipping against an agreed plan, architecture and security owned end to end, tech lead on investor and customer calls, help hiring the first engineer. Week-4 milestone not shipped means the next month is free." } }
           ]
         }
       },
@@ -129,10 +129,10 @@
         "@type": "FAQPage",
         "@id": "https://glintvex.com/#faq",
         "mainEntity": [
-          { "@type": "Question", "name": "Do you take equity?", "acceptedAnswer": { "@type": "Answer", "text": "No. A monthly fee with a 3-month minimum, then month to month." } },
+          { "@type": "Question", "name": "Do you take equity?", "acceptedAnswer": { "@type": "Answer", "text": "No. A monthly fee, month to month." } },
           { "@type": "Question", "name": "What does \"technical co-founder for 90 days\" mean?", "acceptedAnswer": { "@type": "Answer", "text": "We act as your tech lead. We ship your next milestone every week, own the architecture, security and customer data, answer the tech questions on investor and customer calls, and help you hire your first engineer." } },
-          { "@type": "Question", "name": "How much does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a 2-week Technical Takeover for $1,500, fully credited to month 1. After that it's $4,900 a month for about 20 hours a week, with a 3-month minimum. The next 2 founders get a founding price of $3,900 a month in exchange for a case study." } },
-          { "@type": "Question", "name": "What's the guarantee?", "acceptedAnswer": { "@type": "Answer", "text": "If the milestone we agree for week 4 isn't shipped, the next month is free." } },
+          { "@type": "Question", "name": "How much does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a 1-week Readiness Check for $1,500, credited to month 1 if you continue within 14 days. After that it's $4,900 a month for about 20 hours a week, month to month. The next 2 founders get a founding price of $3,900 a month in exchange for a case study." } },
+          { "@type": "Question", "name": "What's the guarantee?", "acceptedAnswer": { "@type": "Answer", "text": "Two. If the Readiness Check doesn't find at least 3 issues worth fixing, you don't pay for it. And if the milestone we agree for week 4 isn't shipped, the next month is free." } },
           { "@type": "Question", "name": "What if we find a CTO?", "acceptedAnswer": { "@type": "Answer", "text": "Great. We help you vet them and hand over everything: code, docs and a runbook." } },
           { "@type": "Question", "name": "Who owns the code?", "acceptedAnswer": { "@type": "Answer", "text": "You do, from day one. Your GitHub, your cloud accounts, your documentation." } },
           { "@type": "Question", "name": "Can you take over an AI-built or freelancer-built codebase?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We audit first, fix what's risky (auth, payments, customer data access), then improve or rebuild only where it pays off." } },
@@ -161,6 +161,7 @@
       </a>
       <nav class="nav__links" aria-label="Primary">
         <a href="#problem">Why us</a>
+        <a href="#readiness">Readiness Check</a>
         <a href="#work">Work</a>
         <a href="#process">How it works</a>
         <a href="#engage">Pricing</a>
@@ -174,7 +175,7 @@
       </div>
     </div>
     <div class="nav__mobile" id="mobileMenu" hidden>
-      <a href="#problem">Why us</a><a href="#work">Work</a><a href="#process">How it works</a>
+      <a href="#problem">Why us</a><a href="#readiness">Readiness Check</a><a href="#work">Work</a><a href="#process">How it works</a>
       <a href="#engage">Pricing</a><a href="#team">Team</a><a href="#faq">FAQ</a>
       <button class="btn" data-book>Book a call</button>
     </div>
@@ -282,15 +283,15 @@
         <div class="services">
           <article class="svc" data-fade>
             <span class="svc__n">01</span>
-            <h3>"I need a technical co-founder."</h3>
-            <p>Investors ask who owns the tech, and the search for the right co-founder takes months.</p>
-            <ul><li>A tech lead from week 1</li><li>Answers on investor and customer calls</li><li>Due-diligence docs for your next round</li></ul>
+            <h3>"Our AI-built app keeps breaking."</h3>
+            <p>It worked in the demo. Built with Lovable, Bolt, Replit or Supabase, it now breaks with real users: logins fail, payments drop, and every fix breaks something else.</p>
+            <ul><li>Exposed keys and data access rules checked</li><li>Logins and Stripe fixed on the money paths</li><li>Rebuild only where it pays off</li></ul>
           </article>
           <article class="svc" data-fade>
             <span class="svc__n">02</span>
-            <h3>"Every change breaks something."</h3>
-            <p>The MVP that got you here, built by a freelancer or an AI tool, can't carry the next milestone.</p>
-            <ul><li>Audit first, fix what's risky</li><li>Tests and alerts on the money paths</li><li>Rebuild only where it pays off</li></ul>
+            <h3>"Series A diligence is coming."</h3>
+            <p>Investors will ask who owns the code, what breaks at 10x users and how customer data is protected. A red flag can delay a round or cut the valuation.</p>
+            <ul><li>Code and account ownership sorted</li><li>Architecture notes and a tech brief</li><li>Debt hotspots fixed before they ask</li></ul>
           </article>
           <article class="svc" data-fade>
             <span class="svc__n">03</span>
@@ -304,6 +305,35 @@
             <p>The runway clock is running while the roadmap stalls and customers wait.</p>
             <ul><li>Weekly shipping against a 90-day plan</li><li>A short update every Friday</li><li>Week-4 guarantee</li></ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== READINESS CHECK -->
+    <section class="section" id="readiness">
+      <div class="wrap">
+        <header class="head">
+          <p class="eyebrow" data-fade>Start small · 1 week · $1,500</p>
+          <h2 class="h2" data-split>Find out what will break before your users or investors do.</h2>
+          <p class="head__sub" data-fade>The Production and Series A Readiness Check. One week, a fixed price, and a written answer to "is this product ready for what's next?"</p>
+        </header>
+        <div class="services">
+          <article class="svc" data-fade><span class="svc__n">01</span><h3>Security and data</h3><p>Exposed keys, database access rules, admin routes. Each risk ranked, with the fix.</p></article>
+          <article class="svc" data-fade><span class="svc__n">02</span><h3>Logins and accounts</h3><p>Sign-up, password reset, social login and sessions under real use.</p></article>
+          <article class="svc" data-fade><span class="svc__n">03</span><h3>Payments</h3><p>Stripe webhooks, failed payments, subscription changes. Where revenue leaks.</p></article>
+          <article class="svc" data-fade><span class="svc__n">04</span><h3>Performance</h3><p>Page speed, slow queries, and what happens past a few hundred users.</p></article>
+          <article class="svc" data-fade><span class="svc__n">05</span><h3>Code ownership</h3><p>Who owns the repo and accounts, and contractor IP assignment. What investors ask for.</p></article>
+          <article class="svc" data-fade><span class="svc__n">06</span><h3>Investor readiness</h3><p>Architecture notes, documentation gaps and technical-debt hotspots.</p></article>
+        </div>
+        <div class="promise" data-fade>
+          <div><b>A written report</b><span>Every issue ranked by what it costs you: money, users, fundraising.</span></div>
+          <div><b>A 90-day plan</b><span>What to fix first, what to build next, and what it costs.</span></div>
+          <div><b>3 issues or it's free</b><span>If we don't find at least 3 issues worth fixing, you don't pay.</span></div>
+          <div><b>Credited if you continue</b><span>Start the partner retainer within 14 days and the $1,500 comes off month 1.</span></div>
+        </div>
+        <div class="hero__ctas" data-fade style="margin-top:28px">
+          <button class="btn btn--lg" data-book data-magnetic>Book the Readiness Check <span class="arr">→</span></button>
         </div>
       </div>
     </section>
@@ -415,11 +445,11 @@
       <div class="wrap">
         <header class="head">
           <p class="eyebrow" data-fade>How it works</p>
-          <h2 class="h2" data-split>Start with two weeks. Then 90 days of shipping.</h2>
+          <h2 class="h2" data-split>Start with one week. Then ship every week.</h2>
         </header>
         <ol class="steps">
           <li class="step" data-fade><span class="step__n">01</span><h3>Free 30-minute call</h3><p>Your product, your next milestone and your runway. We tell you honestly whether we're the right fit.</p><small class="mono">Day 0 · free</small></li>
-          <li class="step" data-fade><span class="step__n">02</span><h3>Technical Takeover</h3><p>We audit what exists, fix the top 3 fires and agree the 90-day plan with you, in writing.</p><small class="mono">2 weeks · $1,500, credited</small></li>
+          <li class="step" data-fade><span class="step__n">02</span><h3>Readiness Check</h3><p>We check security, logins, payments, speed and code ownership, then give you a written report and a 90-day plan.</p><small class="mono">1 week · $1,500, credited</small></li>
           <li class="step" data-fade><span class="step__n">03</span><h3>90 days of shipping</h3><p>Weekly releases against the plan, a short update every Friday, and a tech lead on your investor calls.</p><small class="mono">Weeks 3–14</small></li>
           <li class="step" data-fade><span class="step__n">04</span><h3>Hire and hand over</h3><p>We help you hire your first engineer and hand over the code, docs and a runbook.</p><small class="mono">When you're ready</small></li>
         </ol>
@@ -443,16 +473,16 @@
         <div class="models">
           <article class="model" data-fade>
             <p class="model__tag mono">Start here</p>
-            <h3>Technical Takeover</h3>
-            <p class="model__when">2 weeks · $1,500, credited to month 1</p>
-            <p>We get into your product, fix the top 3 fires and agree the 90-day plan. Useful on its own, even if you stop there.</p>
-            <ul><li>Code, infrastructure and security audit</li><li>Top 3 fixes shipped</li><li>Written 90-day plan</li></ul>
-            <button class="btn btn--ghost" data-book>Start with the Takeover</button>
+            <h3>Readiness Check</h3>
+            <p class="model__when">1 week · $1,500 · credited to month 1</p>
+            <p>A written report on what will break, ranked by business impact, plus a 90-day plan. Useful on its own, even if you stop there.</p>
+            <ul><li>Security, logins, payments, speed</li><li>Code ownership and investor readiness</li><li>3 real issues, or you don't pay</li></ul>
+            <button class="btn btn--ghost" data-book>Start with the Check</button>
           </article>
           <article class="model model--hot" data-fade>
             <p class="model__tag mono">Most chosen</p>
             <h3>90-Day Technical <span style="white-space:nowrap">Co-Founder</span></h3>
-            <p class="model__when">$4,900/month · about 20 hours a week · 3-month minimum</p>
+            <p class="model__when">$4,900/month · about 20 hours a week · month to month</p>
             <p>Your tech lead for 90 days: weekly shipping, architecture and security owned, investor calls covered, first engineer hired. Founding price for the next 2 founders: $3,900/month, in exchange for a case study.</p>
             <ul><li>Weekly releases and a Friday update</li><li>Hire-your-first-engineer kit</li><li>Due-diligence pack for your next round</li></ul>
             <button class="btn" data-book>Book a call</button>
@@ -462,7 +492,7 @@
             <h3>Stay or hand over</h3>
             <p class="model__when">Month to month · your call</p>
             <p>Keep us on monthly while your team grows, or hand everything to your new engineer with docs and a runbook.</p>
-            <ul><li>Month-to-month support</li><li>Handover to your first hire</li><li>No lock-in after the minimum</li></ul>
+            <ul><li>Month-to-month support</li><li>Handover to your first hire</li><li>No lock-in, ever</li></ul>
             <button class="btn btn--ghost" data-book>Ask about this</button>
           </article>
         </div>
@@ -524,10 +554,10 @@
           <p class="head__sub" data-fade>Something else? <a href="mailto:info@glintvex.com">info@glintvex.com</a></p>
         </header>
         <div class="faq__list">
-          <details open><summary>Do you take equity?</summary><div><p>No. A monthly fee with a 3-month minimum, then month to month.</p></div></details>
+          <details open><summary>Do you take equity?</summary><div><p>No. A monthly fee, month to month.</p></div></details>
           <details><summary>What does "technical co-founder for 90 days" mean?</summary><div><p>We act as your tech lead. We ship your next milestone every week, own the architecture, security and customer data, answer the tech questions on investor and customer calls, and help you hire your first engineer.</p></div></details>
-          <details><summary>How much does it cost?</summary><div><p>Start with a 2-week Technical Takeover for $1,500, fully credited to month 1. After that it's $4,900 a month for about 20 hours a week, with a 3-month minimum. The next 2 founders get a founding price of $3,900 a month in exchange for a case study.</p></div></details>
-          <details><summary>What's the guarantee?</summary><div><p>If the milestone we agree for week 4 isn't shipped, the next month is free.</p></div></details>
+          <details><summary>How much does it cost?</summary><div><p>Start with a 1-week Readiness Check for $1,500, credited to month 1 if you continue within 14 days. After that it's $4,900 a month for about 20 hours a week, month to month. The next 2 founders get a founding price of $3,900 a month in exchange for a case study.</p></div></details>
+          <details><summary>What's the guarantee?</summary><div><p>Two. If the Readiness Check doesn't find at least 3 issues worth fixing, you don't pay for it. And if the milestone we agree for week 4 isn't shipped, the next month is free.</p></div></details>
           <details><summary>What if we find a CTO?</summary><div><p>Great. We help you vet them and hand over everything: code, docs and a runbook.</p></div></details>
           <details><summary>Who owns the code?</summary><div><p>You do, from day one. Your GitHub, your cloud accounts, your documentation.</p></div></details>
           <details><summary>Can you take over an AI-built or freelancer-built codebase?</summary><div><p>Yes. We audit first, fix what's risky (auth, payments, customer data access), then improve or rebuild only where it pays off.</p></div></details>
