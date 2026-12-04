@@ -15,6 +15,7 @@ Book a call: https://calendly.com/saudagarsaim/30min
 
 ## Selected work
 
+- **Slabline** (Glintvex's own product, contractor SaaS, US): quoting, online approval and deposits for US concrete contractors. Homeowners get a price range from one link and pay the deposit before concrete is ordered. https://slabline.glintvex.com/
 - **OnlyPark** (PropTech, Australia): took over after the previous developers left; rebuilt the operations dashboard and API on Next.js, NestJS and AWS in 8 weeks. 80% faster page loads; contract extended.
 - **The Pip Collective** (FinTech, trading education): rebuilt auth and Stripe payment flows on a live platform without a rewrite. 99% payment success restored.
 - **Dawlati** (job platform, UAE): bilingual English/Arabic job portal with a NestJS backend. 100k+ listings and applications supported.
